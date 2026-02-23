@@ -1,0 +1,85 @@
+/* Configuración general */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #7a7a7a;
+}
+
+/* Clase para el área principal */
+.areaPrincipal {
+  background-image: url("/img/fondo.png");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  width: 100%;
+  height: auto;
+  opacity: 0.7;
+}
+
+/* Identificador encabezado */
+#encabezado {
+  background: #d0e6f8;
+  height: 240px;
+  text-align: center;
+  background-image: url("/img/logo.jpg");
+  background-repeat: no-repeat;
+  background-size: 180px 180px;
+}
+
+/* Clase pie de página */
+.piePagina {
+  width: 100%;
+  height: 100px;
+  background: #15101b;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  text-align: center;
+  line-height: 100px;
+}
+
+/* Menú */
+#menu {
+  height: 40px;
+  position: relative;
+  top: 200px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111111;
+}
+
+/* Área de datos */
+#datos {
+  width: 80%;
+  background-color: #88e94f;
+  height: 600px;
+  margin: auto;
+  opacity: 1;
+  color: #2a3e55;
+  padding: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
